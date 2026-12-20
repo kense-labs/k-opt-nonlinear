@@ -1,6 +1,6 @@
 # k-opt-nonlinear
 
-K1666 · 非线性约束优化 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1666 · 非线性约束优化 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 带非线性不等式约束 x^2 <= r^2 与下界 x >= lo 的目标最小化求解器，校验可行域非空并返回 KKT 乘子。
 
@@ -11,7 +11,7 @@ K1666 · 非线性约束优化 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import opt_nonlinear;`：
 
 ```sh
-k add kense-labs/k-opt-nonlinear --version "^0.1.0"
+k add kense-labs/k-opt-nonlinear --version "^0.1.1"
 k lock
 k audit
 ```
