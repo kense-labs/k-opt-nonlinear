@@ -1,0 +1,8 @@
+{
+  "scope": "带非线性不等式约束 x^2 <= r^2 与下界 x >= lo 的目标最小化求解器，校验可行域非空并返回 KKT 乘子。",
+  "domain": "半径 r、下界 lo 与目标点 target 组合共 24 组状态。",
+  "mutant": [
+    "    if lo > radius {",
+    "    if lo >= radius {"
+  ]
+}
