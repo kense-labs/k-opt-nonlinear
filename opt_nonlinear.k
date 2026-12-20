@@ -1,7 +1,7 @@
 namespace opt_nonlinear;
 
 import std;
-import .internal.core;
+import .internal.opt_nonlinear_core;
 
 struct NlpResult {
     ok:         bool = false,
@@ -26,7 +26,7 @@ fn solve_constraints(target: f64, radius: f64, lo: f64) -> NlpResult {
         return NlpResult { ok: false, rc: 2, .. };
     }
     let eff_lo = if lo > -radius { lo } else { -radius };
-    let x = core::project_interval(target, eff_lo, radius);
+    let x = opt_nonlinear_core::project_interval(target, eff_lo, radius);
     let obj = 0.5 * (x - target) * (x - target);
     let mult = if target > radius && radius > 0.0 { (target - radius) / (2.0 * radius) } else { 0.0 };
     return NlpResult { ok: true, rc: 0, x: x, objective: obj, multiplier: mult };

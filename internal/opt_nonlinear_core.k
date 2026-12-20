@@ -1,4 +1,4 @@
-namespace core;
+namespace opt_nonlinear_core;
 
 import std;
 
