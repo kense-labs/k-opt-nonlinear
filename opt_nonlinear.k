@@ -11,14 +11,14 @@ struct NlpResult {
     multiplier: f64  = 0.0,
 }
 
-fn nonlinear_diagnostic(rc: i64) -> const u8[:] {
+inline fn nonlinear_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "negative constraint radius"; }
     return "infeasible nonlinear constraints";
 }
 
 // Minimize 0.5 * (x - target)^2 s.t. x^2 <= radius^2 and x >= lo
-fn solve_constraints(target: f64, radius: f64, lo: f64) -> NlpResult {
+inline fn solve_constraints(target: f64, radius: f64, lo: f64) -> NlpResult {
     if radius < 0.0 {
         return NlpResult { ok: false, rc: 1, .. };
     }
